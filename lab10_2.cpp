@@ -12,6 +12,7 @@ for(int i=0;i<N;i++){
     cout<<endl;
 }
         return 0;
+		
 }
 
 int main(){
